@@ -1,0 +1,27 @@
+{
+  "overview": "LavanyaOS is a premium centralized multi-branch billing and operations management system for a devotional products retail business. Built with a deep maroon, gold, and cream palette, it provides an executive-grade dashboard experience for managing 6+ branches, inventory, billing with GST support, reports, expenses, and customer data.",
+  "features": [
+    "Multi-branch Super Admin dashboard with KPI cards and charts",
+    "Role-based access: Super Admin, Branch Manager, Staff, Accounting",
+    "POS billing with GST toggle, barcode scan, and payment modes (Cash/UPI/Card/Credit)",
+    "Inventory management with low-stock alerts and restock actions",
+    "Reports & Analysis with bar, line, and donut charts",
+    "Expenses & Salaries tracking",
+    "Customer CRM view",
+    "Settings/Masters for branches, products, and GST rates",
+    "Premium deep maroon, gold, and cream design system"
+  ],
+  "category": "business-operations",
+  "tags": [
+    "ecommerce",
+    "billing",
+    "gst",
+    "inventory",
+    "dashboard",
+    "multi-branch",
+    "pos",
+    "devotional-products",
+    "operations-management"
+  ],
+  "last_updated": "2026-04-14T20:37:32.372Z"
+}
